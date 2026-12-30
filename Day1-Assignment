@@ -1,0 +1,42 @@
+<html>
+<head>
+<title>My personal portfolio</title>
+</head>
+<body>
+<h1>Welcome to my Portfolio</h1>
+<hr><br>
+<h2>About Me</h2>
+<p>My name is <strong>Regi Rufina</strong>.I am a <em>B.Tech IT Graduate</em>.I am interested in <u>Software Testing </u> and learning new technologies. I am a <mark> quick learner </mark>
+and <del> I create web pages </del> I test websites and I am a <small> adaptable </small> person.My favorite expression is 
+Superscript:X<sup>Y</sup>.
+My favorite chemical equation is
+Subscript:H<sub>2</sub>O</p>
+<h3>My referral sections</h3>
+<a href="https://www.google.com">Google</a><br>
+<a href="https://www.yahoo.com" target="_blank">yahoo</a><br>
+<a href="mailto:email@mail.com">sample@mail.com</a><br>
+<h4>Technical skills</h4>
+<ol>
+<li>Java</li>
+<li>HTML</li>
+<li>CSS</li>
+<li>IOT</li>
+</ol>
+<h5>Projects</h5>
+<ul>
+<li>Animal Intrusion Detection</li>
+<li>Traffic signal monitoring</li>
+<li>Library Management</li>
+</ul>
+<dl>
+<dt>HTML</dt>
+<dd>Hypertext Markup Language</dd>
+<dl>
+<h6>My favorite Image</h6>
+<img src="images.jpg" alt="dolpins" width="100" height="100">
+<hr>
+</body>
+</html>
+
+
+
